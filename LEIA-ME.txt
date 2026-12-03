@@ -1,0 +1,8 @@
+AGROCOVER — versão web para iPhone, iPad e Android
+
+1. Extraia o ZIP no computador. Hospede os arquivos da pasta (index.html, sw.js, manifest.webmanifest e ícones) juntos em um serviço de hospedagem estática HTTPS, por exemplo GitHub Pages. Não envie dados de parcelas; apenas os arquivos do app. Não há URL hospedada nesta entrega.
+2. Abra o endereço HTTPS no Safari do iPhone. Toque em Compartilhar > Adicionar à Tela de Início; ative Abrir como App da Web quando disponível.
+3. Abra o ícone AgroCover. O primeiro acesso requer internet para registrar o cache. Para conferir o offline, ative o modo avião e reabra; o iOS pode descartar caches posteriormente.
+4. Tire foto, grave vídeo ou carregue da galeria. O seletor de mídia depende do iOS. No salvamento, o navegador baixa os arquivos; para colocá-los em Fotos, abra Arquivos > Downloads, selecione a imagem e use Compartilhar > Salvar Imagem (ou Salvar Vídeo). Salvar ambas pode exigir permitir vários downloads; prefira uma de cada vez se houver bloqueio.
+
+A versão web não tem o acesso nativo do PhotoKit e não substitui a versão Xcode para salvamento direto. Não foi testada em iPhone neste ambiente. Não há backend nem envio automático de imagens. Os formatos disponíveis dependem do Safari.
